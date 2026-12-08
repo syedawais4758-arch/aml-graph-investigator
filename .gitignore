@@ -1,0 +1,14 @@
+# large or machine-specific artifacts stay out; small JSON result reports are kept
+artifacts/**/*.pt
+artifacts/**/*.safetensors
+artifacts/**/*.parquet
+__pycache__/
+*.egg-info/
+.venv/
+.env
+.pytest_cache/
+.ruff_cache/
+artifacts/**/*.log
+artifacts/**/*.exit
+artifacts/**/*.parquet
+artifacts/**/*.err
