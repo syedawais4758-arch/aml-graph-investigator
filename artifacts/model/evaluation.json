@@ -1,0 +1,260 @@
+{
+  "world_seed_2": {
+    "positives": 51,
+    "accounts": 2650,
+    "models": {
+      "rules": {
+        "k=1%": {
+          "pr_auc": 0.24795113547610773,
+          "roc_auc": 0.9615349795170088,
+          "recall@26": 0.49019607843137253,
+          "precision@26": 0.9615384615384616,
+          "k": 26,
+          "recall_by_typology": {
+            "cycle": 0.3333333333333333,
+            "fan_in_mule": 0.5833333333333334,
+            "fan_out": 0.5833333333333334,
+            "structuring": 0.5
+          }
+        },
+        "k=2%": {
+          "pr_auc": 0.24795113547610773,
+          "roc_auc": 0.9615349795170088,
+          "recall@53": 0.9803921568627451,
+          "precision@53": 0.9433962264150944,
+          "k": 53,
+          "recall_by_typology": {
+            "cycle": 1.0,
+            "fan_in_mule": 0.9166666666666666,
+            "fan_out": 1.0,
+            "structuring": 1.0
+          }
+        },
+        "k=4%": {
+          "pr_auc": 0.24795113547610773,
+          "roc_auc": 0.9615349795170088,
+          "recall@106": 0.9803921568627451,
+          "precision@106": 0.4716981132075472,
+          "k": 106,
+          "recall_by_typology": {
+            "cycle": 1.0,
+            "fan_in_mule": 0.9166666666666666,
+            "fan_out": 1.0,
+            "structuring": 1.0
+          }
+        }
+      },
+      "gbdt_behavioural": {
+        "k=1%": {
+          "pr_auc": 0.9734502201130609,
+          "roc_auc": 0.9989815087250754,
+          "recall@26": 0.5098039215686274,
+          "precision@26": 1.0,
+          "k": 26,
+          "recall_by_typology": {
+            "cycle": 0.2,
+            "fan_in_mule": 0.25,
+            "fan_out": 0.75,
+            "structuring": 0.9166666666666666
+          }
+        },
+        "k=2%": {
+          "pr_auc": 0.9734502201130609,
+          "roc_auc": 0.9989815087250754,
+          "recall@53": 0.9411764705882353,
+          "precision@53": 0.9056603773584906,
+          "k": 53,
+          "recall_by_typology": {
+            "cycle": 1.0,
+            "fan_in_mule": 0.75,
+            "fan_out": 1.0,
+            "structuring": 1.0
+          }
+        },
+        "k=4%": {
+          "pr_auc": 0.9734502201130609,
+          "roc_auc": 0.9989815087250754,
+          "recall@106": 0.9803921568627451,
+          "precision@106": 0.4716981132075472,
+          "k": 106,
+          "recall_by_typology": {
+            "cycle": 1.0,
+            "fan_in_mule": 0.9166666666666666,
+            "fan_out": 1.0,
+            "structuring": 1.0
+          }
+        }
+      },
+      "tgnn": {
+        "k=1%": {
+          "pr_auc": 0.9951566286892115,
+          "roc_auc": 0.9998943786826004,
+          "recall@26": 0.5098039215686274,
+          "precision@26": 1.0,
+          "k": 26,
+          "recall_by_typology": {
+            "cycle": 0.0,
+            "fan_in_mule": 1.0,
+            "fan_out": 1.0,
+            "structuring": 0.16666666666666666
+          }
+        },
+        "k=2%": {
+          "pr_auc": 0.9951566286892115,
+          "roc_auc": 0.9998943786826004,
+          "recall@53": 0.9803921568627451,
+          "precision@53": 0.9433962264150944,
+          "k": 53,
+          "recall_by_typology": {
+            "cycle": 0.9333333333333333,
+            "fan_in_mule": 1.0,
+            "fan_out": 1.0,
+            "structuring": 1.0
+          }
+        },
+        "k=4%": {
+          "pr_auc": 0.9951566286892115,
+          "roc_auc": 0.9998943786826004,
+          "recall@106": 1.0,
+          "precision@106": 0.4811320754716981,
+          "k": 106,
+          "recall_by_typology": {
+            "cycle": 1.0,
+            "fan_in_mule": 1.0,
+            "fan_out": 1.0,
+            "structuring": 1.0
+          }
+        }
+      }
+    }
+  },
+  "world_seed_3": {
+    "positives": 51,
+    "accounts": 2650,
+    "models": {
+      "rules": {
+        "k=1%": {
+          "pr_auc": 0.19831565538100088,
+          "roc_auc": 0.9018513908064189,
+          "recall@26": 0.43137254901960786,
+          "precision@26": 0.8461538461538461,
+          "k": 26,
+          "recall_by_typology": {
+            "cycle": 0.4,
+            "fan_in_mule": 0.5833333333333334,
+            "fan_out": 0.4166666666666667,
+            "structuring": 0.3333333333333333
+          }
+        },
+        "k=2%": {
+          "pr_auc": 0.19831565538100088,
+          "roc_auc": 0.9018513908064189,
+          "recall@53": 0.8627450980392157,
+          "precision@53": 0.8301886792452831,
+          "k": 53,
+          "recall_by_typology": {
+            "cycle": 0.6666666666666666,
+            "fan_in_mule": 0.8333333333333334,
+            "fan_out": 1.0,
+            "structuring": 1.0
+          }
+        },
+        "k=4%": {
+          "pr_auc": 0.19831565538100088,
+          "roc_auc": 0.9018513908064189,
+          "recall@106": 0.8627450980392157,
+          "precision@106": 0.41509433962264153,
+          "k": 106,
+          "recall_by_typology": {
+            "cycle": 0.6666666666666666,
+            "fan_in_mule": 0.8333333333333334,
+            "fan_out": 1.0,
+            "structuring": 1.0
+          }
+        }
+      },
+      "gbdt_behavioural": {
+        "k=1%": {
+          "pr_auc": 0.9528551955405392,
+          "roc_auc": 0.995133875019804,
+          "recall@26": 0.5098039215686274,
+          "precision@26": 1.0,
+          "k": 26,
+          "recall_by_typology": {
+            "cycle": 0.6666666666666666,
+            "fan_in_mule": 0.16666666666666666,
+            "fan_out": 0.3333333333333333,
+            "structuring": 0.8333333333333334
+          }
+        },
+        "k=2%": {
+          "pr_auc": 0.9528551955405392,
+          "roc_auc": 0.995133875019804,
+          "recall@53": 0.9215686274509803,
+          "precision@53": 0.8867924528301887,
+          "k": 53,
+          "recall_by_typology": {
+            "cycle": 1.0,
+            "fan_in_mule": 0.6666666666666666,
+            "fan_out": 1.0,
+            "structuring": 1.0
+          }
+        },
+        "k=4%": {
+          "pr_auc": 0.9528551955405392,
+          "roc_auc": 0.995133875019804,
+          "recall@106": 0.9411764705882353,
+          "precision@106": 0.4528301886792453,
+          "k": 106,
+          "recall_by_typology": {
+            "cycle": 1.0,
+            "fan_in_mule": 0.75,
+            "fan_out": 1.0,
+            "structuring": 1.0
+          }
+        }
+      },
+      "tgnn": {
+        "k=1%": {
+          "pr_auc": 0.9888901220865705,
+          "roc_auc": 0.9996001478698444,
+          "recall@26": 0.5098039215686274,
+          "precision@26": 1.0,
+          "k": 26,
+          "recall_by_typology": {
+            "cycle": 0.0,
+            "fan_in_mule": 1.0,
+            "fan_out": 0.9166666666666666,
+            "structuring": 0.25
+          }
+        },
+        "k=2%": {
+          "pr_auc": 0.9888901220865705,
+          "roc_auc": 0.9996001478698444,
+          "recall@53": 0.9803921568627451,
+          "precision@53": 0.9433962264150944,
+          "k": 53,
+          "recall_by_typology": {
+            "cycle": 0.9333333333333333,
+            "fan_in_mule": 1.0,
+            "fan_out": 1.0,
+            "structuring": 1.0
+          }
+        },
+        "k=4%": {
+          "pr_auc": 0.9888901220865705,
+          "roc_auc": 0.9996001478698444,
+          "recall@106": 1.0,
+          "precision@106": 0.4811320754716981,
+          "k": 106,
+          "recall_by_typology": {
+            "cycle": 1.0,
+            "fan_in_mule": 1.0,
+            "fan_out": 1.0,
+            "structuring": 1.0
+          }
+        }
+      }
+    }
+  }
+}

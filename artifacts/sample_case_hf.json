@@ -1,0 +1,293 @@
+{
+  "case_id": "CASE-I00035-1796750974",
+  "account": "I00035",
+  "score": 0.9344188570976257,
+  "kyc": {
+    "kind": "individual",
+    "age_days": 70,
+    "expected_monthly": 4027.284677015955,
+    "country_risk": 0
+  },
+  "hits": [
+    {
+      "typology": "fan_in_mule",
+      "account": "I00035",
+      "txn_ids": [
+        "T020014307",
+        "T020014548",
+        "T020015340",
+        "T020015386",
+        "T020015437",
+        "T020016481",
+        "T020016527",
+        "T020017060",
+        "T020017174",
+        "T020017392",
+        "T020015041",
+        "T020016797",
+        "T020016808",
+        "T020017982",
+        "T020018931",
+        "T020019459"
+      ],
+      "facts": {
+        "senders": 10,
+        "inbound_total": 8806.29,
+        "forwarded_total": 9665.53,
+        "forward_ratio": 1.098
+      }
+    }
+  ],
+  "typology": "fan_in_mule",
+  "facts": [
+    {
+      "name": "first_date",
+      "value": "2026-09-09",
+      "kind": "date",
+      "txn_ids": [
+        "T020014307",
+        "T020014548",
+        "T020015041",
+        "T020015340",
+        "T020015386",
+        "T020015437",
+        "T020016481",
+        "T020016527",
+        "T020016797",
+        "T020016808",
+        "T020017060",
+        "T020017174",
+        "T020017392",
+        "T020017982",
+        "T020018931",
+        "T020019459"
+      ],
+      "agg": "min_ts"
+    },
+    {
+      "name": "last_date",
+      "value": "2026-09-14",
+      "kind": "date",
+      "txn_ids": [
+        "T020014307",
+        "T020014548",
+        "T020015041",
+        "T020015340",
+        "T020015386",
+        "T020015437",
+        "T020016481",
+        "T020016527",
+        "T020016797",
+        "T020016808",
+        "T020017060",
+        "T020017174",
+        "T020017392",
+        "T020017982",
+        "T020018931",
+        "T020019459"
+      ],
+      "agg": "max_ts"
+    },
+    {
+      "name": "expected_monthly",
+      "value": 4027.28,
+      "kind": "amount",
+      "txn_ids": [],
+      "agg": null
+    },
+    {
+      "name": "senders",
+      "value": 10,
+      "kind": "count",
+      "txn_ids": [
+        "T020014307",
+        "T020014548",
+        "T020015340",
+        "T020015386",
+        "T020015437",
+        "T020016481",
+        "T020016527",
+        "T020017060",
+        "T020017174",
+        "T020017392"
+      ],
+      "agg": "nunique_src"
+    },
+    {
+      "name": "inbound_total",
+      "value": 8806.29,
+      "kind": "amount",
+      "txn_ids": [
+        "T020014307",
+        "T020014548",
+        "T020015340",
+        "T020015386",
+        "T020015437",
+        "T020016481",
+        "T020016527",
+        "T020017060",
+        "T020017174",
+        "T020017392"
+      ],
+      "agg": "sum"
+    },
+    {
+      "name": "forwarded_total",
+      "value": 9665.53,
+      "kind": "amount",
+      "txn_ids": [
+        "T020015041",
+        "T020016797",
+        "T020016808",
+        "T020017982",
+        "T020018931",
+        "T020019459"
+      ],
+      "agg": "sum"
+    },
+    {
+      "name": "forward_ratio",
+      "value": 1.098,
+      "kind": "ratio",
+      "txn_ids": [],
+      "agg": null
+    }
+  ],
+  "top_edges": [
+    [
+      "T020018931",
+      0.06019214913249016
+    ],
+    [
+      "T020017982",
+      0.028945311903953552
+    ],
+    [
+      "T020005756",
+      0.014587584882974625
+    ],
+    [
+      "T020072387",
+      0.009630746208131313
+    ],
+    [
+      "T020054037",
+      0.008226731792092323
+    ],
+    [
+      "T020002472",
+      0.0037565184757113457
+    ],
+    [
+      "T020070535",
+      0.0036618744488805532
+    ],
+    [
+      "T020014307",
+      0.003188652452081442
+    ],
+    [
+      "T020015340",
+      0.0027689116541296244
+    ],
+    [
+      "T020016527",
+      0.0017852450255304575
+    ]
+  ],
+  "narrative": "Subject account I00035 (individual, opened 70 days before review, expected monthly activity $4,027.28). Between 2026-09-09 and 2026-09-14 the subject received funds from 10 distinct senders totalling $8,806.29 and forwarded $9,665.53 (110%) to external accounts shortly after receipt, consistent with money-mule activity. Supporting transaction identifiers are attached. Recommend review for SAR filing.",
+  "drafter": "template",
+  "audit_errors": [],
+  "drafts_rejected": 2,
+  "counterfactual": {
+    "cited_transactions": 16,
+    "detector_fires_without_evidence": false,
+    "evidence_necessary": true,
+    "gnn_score": 0.9344,
+    "gnn_score_without_evidence": 0.1939
+  },
+  "recommendation": "recommend_file_sar",
+  "decision": null,
+  "trace": [
+    {
+      "step": "triage",
+      "t": 1796750975.407,
+      "score": 0.9344,
+      "score_without_top_edges": 0.1782
+    },
+    {
+      "step": "triage_rules",
+      "t": 1796750975.609,
+      "hits": [
+        "fan_in_mule"
+      ]
+    },
+    {
+      "step": "gather",
+      "t": 1796750976.341,
+      "typology": "fan_in_mule",
+      "n_facts": 7,
+      "fact_tieout_errors": []
+    },
+    {
+      "step": "draft",
+      "t": 1796750997.841,
+      "drafter": "hf:Qwen/Qwen2.5-0.5B-Instruct",
+      "attempt": 1
+    },
+    {
+      "step": "audit",
+      "t": 1796750997.848,
+      "ok": false,
+      "errors": [
+        "unsupported content or legal conclusion: 'email'",
+        "unsupported content or legal conclusion: 'fraudulent'",
+        "unsupported content or legal conclusion: 'email'",
+        "unsupported content or legal conclusion: 'verified'",
+        "unsupported content or legal conclusion: 'legitimate'"
+      ]
+    },
+    {
+      "step": "draft",
+      "t": 1796751020.263,
+      "drafter": "hf:Qwen/Qwen2.5-0.5B-Instruct",
+      "attempt": 2
+    },
+    {
+      "step": "audit",
+      "t": 1796751020.271,
+      "ok": false,
+      "errors": [
+        "date 'October 9, 2026' (2026-10-09) is not a ledger fact",
+        "unsupported content or legal conclusion: 'email'",
+        "unsupported content or legal conclusion: 'fraudulent'"
+      ]
+    },
+    {
+      "step": "draft",
+      "t": 1796751020.272,
+      "drafter": "template",
+      "attempt": 3
+    },
+    {
+      "step": "audit",
+      "t": 1796751020.278,
+      "ok": true,
+      "errors": []
+    },
+    {
+      "step": "counterfactual",
+      "t": 1796751020.536,
+      "cited_transactions": 16,
+      "detector_fires_without_evidence": false,
+      "evidence_necessary": true,
+      "gnn_score": 0.9344,
+      "gnn_score_without_evidence": 0.1939
+    },
+    {
+      "step": "disposition",
+      "t": 1796751020.537,
+      "recommendation": "recommend_file_sar"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+    "cases": 8,
+    "first_draft_pass": 0.0,
+    "pass_within_2_drafts": 0.0,
+    "template_fallback": 1.0,
+    "error_categories": {
+      "unsupported": 22,
+      "number": 20,
+      "sentence": 7,
+      "amount": 3
+    }
+  }
+}
