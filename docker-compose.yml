@@ -1,0 +1,25 @@
+# `docker compose up`: the one-shot trainer builds artifacts/model (rules vs GBDT vs GNN, inductive eval),
+# then the API starts against it. Re-train with `docker compose run --rm trainer`.
+services:
+  trainer:
+    build: .
+    command: ["sh", "-c", "test -f /srv/artifacts/model/tgnn.pt || (aml train && aml evaluate)"]
+    environment: {OMP_NUM_THREADS: "4"}
+    volumes: ["./artifacts:/srv/artifacts"]
+    restart: "no"
+  api:
+    build: .
+    depends_on:
+      trainer: {condition: service_completed_successfully}
+    ports: ["8000:8000"]
+    environment:
+      AML_MODEL_DIR: /srv/artifacts/model
+      AML_DRAFTER: ${AML_DRAFTER:-template}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    volumes: ["./artifacts:/srv/artifacts", "hf:/models"]
+  prometheus:
+    image: prom/prometheus:latest
+    volumes: ["./deploy/prometheus.yml:/etc/prometheus/prometheus.yml:ro"]
+    ports: ["9090:9090"]
+volumes:
+  hf:
